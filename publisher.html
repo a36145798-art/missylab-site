@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Missy Singularity Publisher</title>
+<meta name="description" content="Missy Singularity Publisher: a private internal tool its operator, Missy Singularity LLC, uses to upload to and manage the operator's own YouTube channels through YouTube API Services.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap bar">
+  <a class="mark" href="index.html"><span class="dot" aria-hidden="true"></span>Missy Singularity</a>
+  <nav aria-label="Site">
+    <a href="publisher.html" aria-current="page">Publisher</a>
+    <a href="privacy.html">隱私權 Privacy</a>
+    <a href="terms.html">條款 Terms</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="dochead">
+    <p class="eyebrow">Missy Singularity LLC</p>
+    <h1>Missy Singularity Publisher<span>私人內部工具 · A private, internal tool</span></h1>
+    <p class="meta">隱私權政策 <a href="privacy.html">privacy.html</a> · 服務條款 <a href="terms.html">terms.html</a></p>
+    <p class="langs">語言 Language：<a href="#zh">中文</a><a href="#en">English</a></p>
+  </section>
+
+  <section class="block lang" id="zh" lang="zh-Hant-TW">
+    <p class="label">中文</p>
+    <div class="body">
+      <div class="note">
+        <p><strong>使用 YouTube API 服務。</strong>本工具透過 YouTube API 服務（YouTube Data API v3 與 YouTube Analytics API）運作。使用本工具即表示你同意受 <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube 服務條款</a>約束。</p>
+        <p>Google 如何處理資料，請見 <a href="http://www.google.com/policies/privacy" rel="noopener">Google 隱私權政策</a>；本工具如何處理資料，請見本工具的<a href="privacy.html">隱私權政策</a>。</p>
+      </div>
+
+      <h2>這是什麼</h2>
+      <p>Missy Singularity Publisher 是一個私人的內部桌面工具，只在營運者自己的 Windows 電腦上執行，用來管理營運者自己的 YouTube 頻道。它不對外提供、不販售、不開放註冊，也沒有其他使用者。</p>
+
+      <h2>它做什麼</h2>
+      <ul>
+        <li>把營運者自己製作完成的影片上傳到營運者自己的頻道。<strong>每支影片一律以「私人」狀態上傳</strong>，是否公開、何時公開，只由營運者本人決定。營運者排定公開時間時，本工具只更新該影片的隱私狀態與排定的公開時間。</li>
+        <li>上傳時由營運者設定標題、說明與隱私狀態（公開／不公開／私人），並設定影片縮圖與字幕。</li>
+        <li>確認每個授權屬於哪個頻道，並設定營運者自己頻道的說明、關鍵字與橫幅。</li>
+        <li>讀取營運者自己頻道的 YouTube Analytics 數據（觀看次數、觀看時間、觀眾留存率），用來決定下一支影片的方向。</li>
+        <li>留言回覆功能開啟時，讀取營運者自己影片下的留言，並在營運者自己的影片下發表留言與回覆。</li>
+      </ul>
+
+      <h2>誰使用它</h2>
+      <p>只有營運者本人：Missy Singularity LLC。它只連結營運者自己授權的頻道。</p>
+
+      <h2>資料</h2>
+      <p>所有資料只存在營運者自己的電腦上，不出售。本工具沒有自己的伺服器；除了 Google 與 YouTube 本身，只有在留言回覆功能開啟時，會把影片標題與留言文字送到 Anthropic 的 Claude API 草擬回覆。OAuth 權杖存放在不納入版本控制的本機機密資料夾，不會上傳到任何伺服器。本工具每 20 小時（至少每天一次）確認一次授權；若 Google 回報授權已撤銷，會立即刪除該頻道的權杖與已儲存的 API 資料。留言者的顯示名稱與留言內容在本工具讀取 30 天後清除。你可以隨時在 <a href="https://security.google.com/settings/security/permissions" rel="noopener">Google 帳戶的第三方存取權頁面</a>撤銷本工具的存取權，營運者也可以按本工具「頻道與上線」頁面的「撤銷授權」按鈕撤銷。詳情請見<a href="privacy.html">隱私權政策</a>。</p>
+
+      <h2>聯絡方式</h2>
+      <p>電子郵件：<a href="mailto:a36145798@gmail.com">a36145798@gmail.com</a></p>
+    </div>
+  </section>
+
+  <section class="block lang" id="en" lang="en">
+    <p class="label">English</p>
+    <div class="body">
+      <div class="note">
+        <p><strong>Uses YouTube API Services.</strong> This tool works through YouTube API Services (YouTube Data API v3 and YouTube Analytics API). By using it, you agree to be bound by the <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube Terms of Service</a>.</p>
+        <p>How Google handles data is explained in the <a href="http://www.google.com/policies/privacy" rel="noopener">Google Privacy Policy</a>. How this tool handles data is explained in its <a href="privacy.html">Privacy Policy</a>.</p>
+      </div>
+
+      <h2>What it is</h2>
+      <p>Missy Singularity Publisher is a private, internal desktop tool. It runs only on its operator's own Windows PC and manages the operator's own YouTube channels. It is not offered to the public, not sold, has no sign-up and has no other users.</p>
+
+      <h2>What it does</h2>
+      <ul>
+        <li>Uploads the operator's own finished videos to the operator's own channels. <strong>Every video is uploaded as private.</strong> Only the operator decides whether and when a video becomes public. When the operator schedules a publish time, the tool changes only that video's privacy status and scheduled publish time.</li>
+        <li>Lets the operator set each video's title, description and privacy status (public / unlisted / private), and sets its thumbnail and captions.</li>
+        <li>Confirms which channel each authorization belongs to, and sets the description, keywords and banner of the operator's own channels.</li>
+        <li>Reads YouTube Analytics data for the operator's own channels (views, watch time, audience retention) to decide what to make next.</li>
+        <li>When the comment-reply feature is on, reads comments on the operator's own videos and posts comments and replies on those videos.</li>
+      </ul>
+
+      <h2>Who uses it</h2>
+      <p>Only the operator: Missy Singularity LLC. It connects only to channels the operator has authorized personally.</p>
+
+      <h2>Data</h2>
+      <p>All data stays on the operator's own PC and is never sold. The tool has no server of its own. Apart from Google and YouTube themselves, the only data sent anywhere is the video title and comment text, sent to Anthropic's Claude API to draft a reply, and only when the comment-reply feature is on. OAuth tokens are kept in a local secrets folder that is excluded from version control and are never uploaded to any server. The tool re-checks each channel's authorization every 20 hours (at least once a day); if Google reports that the grant was revoked, it deletes that channel's token and stored API data at once. Commenters' display names and comment text are cleared 30 days after the tool reads them. You can revoke this tool's access at any time on the <a href="https://security.google.com/settings/security/permissions" rel="noopener">Google Account third-party access page</a>, and the operator can also use the 撤銷授權 (Disconnect) button on the tool's 頻道與上線 (Channels &amp; launch) page. Details are in the <a href="privacy.html">Privacy Policy</a>.</p>
+
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:a36145798@gmail.com">a36145798@gmail.com</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>Missy Singularity Publisher 不是 YouTube 或 Google 的產品，也未獲其背書。Missy Singularity Publisher is not a product of, or endorsed by, YouTube or Google.</p>
+  <p><a href="index.html">Missy Singularity LLC</a> · <a href="privacy.html">隱私權政策 Privacy Policy</a> · <a href="terms.html">服務條款 Terms of Service</a></p>
+</footer>
+</body>
+</html>
