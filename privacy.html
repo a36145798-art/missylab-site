@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Missy Singularity Publisher</title>
+<meta name="description" content="Privacy Policy of Missy Singularity Publisher, a private internal tool of Missy Singularity LLC that uses YouTube API Services for its operator's own channels.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap bar">
+  <a class="mark" href="index.html"><span class="dot" aria-hidden="true"></span>Missy Singularity</a>
+  <nav aria-label="Site">
+    <a href="publisher.html">Publisher</a>
+    <a href="privacy.html" aria-current="page">隱私權 Privacy</a>
+    <a href="terms.html">條款 Terms</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="dochead">
+    <p class="eyebrow">Missy Singularity Publisher</p>
+    <h1>隱私權政策<span>Privacy Policy</span></h1>
+    <p class="meta">最後更新：2026 年 12 月 5 日 · Last updated: December 5, 2026</p>
+    <p class="langs">語言 Language：<a href="#zh">中文</a><a href="#en">English</a></p>
+  </section>
+
+  <section class="block lang" id="zh" lang="zh-Hant-TW">
+    <p class="label">中文</p>
+    <div class="body">
+      <div class="note">
+        <p><strong>本工具使用 YouTube API 服務。</strong>使用本工具即表示你同意受 <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube 服務條款</a>約束。</p>
+        <p>Google 如何收集與處理資料，請見 <a href="http://www.google.com/policies/privacy" rel="noopener">Google 隱私權政策</a>。你可以隨時在 <a href="https://security.google.com/settings/security/permissions" rel="noopener">https://security.google.com/settings/security/permissions</a> 撤銷本工具的存取權，營運者也可以用本工具內的「撤銷授權」按鈕撤銷（見第 9 節）。</p>
+      </div>
+
+      <h2>1. 適用範圍</h2>
+      <p>本政策說明 Missy Singularity Publisher（以下稱「本工具」）如何處理資料。本工具是私人的內部桌面工具，只在營運者自己的 Windows 電腦上執行，只由營運者本人使用，用來管理營運者自己的 YouTube 頻道。它不對外提供、不販售，也沒有其他使用者。營運者：Missy Singularity LLC。</p>
+
+      <h2>2. 本工具使用的 YouTube API 服務</h2>
+      <p>本工具使用 YouTube Data API v3 與 YouTube Analytics API。營運者透過 Google OAuth 2.0 親自授權每個頻道。本工具要求的權限（OAuth 範圍）是：<code>youtube.upload</code>（上傳影片）；<code>youtube.force-ssl</code>（管理營運者的 YouTube 帳戶：設定縮圖、字幕與頻道品牌，依營運者排定的時間更新影片的隱私狀態，讀取並回覆營運者自己影片下的留言）；<code>yt-analytics.readonly</code>（查看營運者頻道的 YouTube Analytics 報表）。</p>
+      <p>本工具呼叫的 API 方法：videos.insert（上傳影片）；videos.update（只更新 status／publishAt，用於營運者排定的公開）；thumbnails.set；captions.insert；channels.list（mine=true，確認權杖屬於哪個頻道）；channels.update（brandingSettings：頻道說明、關鍵字、橫幅）；channelBanners.insert；commentThreads.list；commentThreads.insert；comments.insert；以及 YouTube Analytics API 的 reports.query。</p>
+
+      <h2>3. 我們存取、收集與儲存的資料</h2>
+      <ul>
+        <li><strong>頻道資訊：</strong>頻道 ID、頻道名稱、帳號代碼（@handle），以及頻道說明、關鍵字、橫幅等品牌設定。</li>
+        <li><strong>影片：</strong>營運者自己上傳的影片檔，以及標題、說明、標籤、縮圖、字幕、隱私狀態與排程時間。</li>
+        <li><strong>數據分析：</strong>營運者自己頻道的 YouTube Analytics 報表，例如觀看次數、觀看時間、觀眾留存率與訂閱人數變化。</li>
+        <li><strong>授權權杖：</strong>Google OAuth 2.0 存取權杖與更新權杖，用來代表營運者呼叫 API。</li>
+        <li><strong>留言（僅在留言回覆功能開啟時）：</strong>營運者自己影片下的公開留言，包括留言 ID、留言者的顯示名稱、留言內容與按讚數，以及本工具自己發出的回覆。</li>
+      </ul>
+      <p>本工具不收集任何人的密碼、電子郵件地址、電話、位置或付款資料。</p>
+
+      <h2>4. 資料的用途</h2>
+      <p>資料只用於：把營運者的影片上傳到營運者自己的頻道並設定縮圖與字幕；依營運者排定的公開時間更新影片的隱私狀態與公開時間；確認權杖屬於哪個頻道，並設定營運者自己頻道的品牌；讀取營運者自己頻道的數據，決定下一支影片的方向；回覆營運者自己影片下的留言。資料不用於廣告、不用於建立個人側寫，也不會與其他來源的資料合併。</p>
+
+      <h2>5. 資料儲存在哪裡</h2>
+      <p>所有資料只存在營運者自己電腦的本機檔案與本工具的本機資料庫中。OAuth 權杖存放在不納入版本控制（git-ignored）的本機機密資料夾，不會上傳到任何伺服器，也不會提供給任何人。本工具沒有雲端伺服器，也沒有線上資料庫。</p>
+
+      <h2>6. 資料分享</h2>
+      <p>我們不出售、出租或交易任何資料。除下列情況外，不與任何第三方分享：</p>
+      <ul>
+        <li><strong>Google／YouTube：</strong>營運者上傳的影片、縮圖與頻道設定，本來就是送到 YouTube。</li>
+        <li><strong>Anthropic（Claude API）：</strong>只在留言回覆功能開啟時，為了草擬回覆，本工具會把影片標題與單則留言的文字送到 Anthropic 的 Claude API。留言者的名稱與頻道 ID 不會送出。Anthropic 依其自身條款處理這些文字。</li>
+        <li><strong>法律要求：</strong>依法律、法院命令或主管機關要求時。</li>
+      </ul>
+
+      <h2>7. Cookie 與追蹤</h2>
+      <p>本網站不使用 cookie、不使用分析或追蹤工具，也不載入任何外部指令碼、字型或圖片。本工具不會在任何人的裝置或瀏覽器上存放或讀取 cookie 或類似資訊；它只把資料寫入營運者電腦上的本機檔案。本網站由 GitHub Pages 代管，GitHub 可能依其自身的隱私聲明，在伺服器紀錄中處理造訪者的 IP 位址。</p>
+
+      <h2>8. 保存期限</h2>
+      <ul>
+        <li><strong>授權權杖：</strong>存放在本機機密資料夾，保存到授權被撤銷或失效為止。</li>
+        <li><strong>授權確認：</strong>本工具每 20 小時（至少每天一次）向 Google 確認各頻道的授權是否仍然有效。若 Google 回報授權已撤銷，本工具會立即刪除該頻道的權杖與它已儲存的 API 資料。</li>
+        <li><strong>數據分析：</strong>頻道授權有效期間，每天讀取一次，以最新數字取代舊數字（每支影片上架第一週的數字在那週結束後讀一次，留作該頻道的成績紀錄）；中斷連結或撤銷授權時刪除（見第 9 節）。</li>
+        <li><strong>留言：</strong>留言者的顯示名稱與留言內容在本工具讀取後 30 天清除，本機還原備份在清除後 7 天內永久刪除。留言 ID 與本工具自己的回覆會保留，讓本工具不會重複回覆同一則留言。</li>
+        <li>營運者自己製作的影片原始檔不屬於 API 資料，由營運者自行保管。</li>
+      </ul>
+
+      <h2>9. 撤銷存取權</h2>
+      <p>你可以隨時用下列任一方式撤銷本工具的存取權，也可以寫信要求營運者在本工具內撤銷某個頻道的授權：</p>
+      <ul>
+        <li><strong>在本工具內：</strong>營運者在本工具「頻道與上線」頁面按下該頻道的「撤銷授權」按鈕。本工具會向 Google 撤銷授權、立即刪除該頻道的權杖，並立即從本工具的資料庫移除該頻道已儲存的 API 資料（留言、影片統計數據）；這些資料的本機還原備份會在 7 天內永久刪除。</li>
+        <li><strong>在 Google 頁面：</strong>到 Google 安全性設定頁面撤銷：<a href="https://security.google.com/settings/security/permissions" rel="noopener">https://security.google.com/settings/security/permissions</a>。本工具每 20 小時確認一次授權；一旦 Google 回報授權已撤銷，本工具會立即刪除該頻道的權杖與已儲存的 API 資料。</li>
+      </ul>
+
+      <h2>10. 刪除資料</h2>
+      <p>寫信到 <a href="mailto:a36145798@gmail.com">a36145798@gmail.com</a> 要求刪除，我們會在 7 天內刪除本工具中所有相關資料，並回信確認。刪除本工具中的資料，不會刪除或變更 YouTube 上的任何內容；YouTube 上的影片、留言與頻道資料，請在 YouTube 或 YouTube 工作室中管理。</p>
+
+      <h2>11. 兒童</h2>
+      <p>本工具不以兒童為對象，也不會刻意收集兒童的資料。</p>
+
+      <h2>12. 政策變更</h2>
+      <p>本政策有變更時，我們會更新本頁並修改上方的「最後更新」日期。</p>
+
+      <h2>13. 聯絡方式</h2>
+      <p>對本政策或你的資料有任何問題，請寫信到 <a href="mailto:a36145798@gmail.com">a36145798@gmail.com</a>。</p>
+    </div>
+  </section>
+
+  <section class="block lang" id="en" lang="en">
+    <p class="label">English</p>
+    <div class="body">
+      <div class="note">
+        <p><strong>This tool uses YouTube API Services.</strong> By using it, you agree to be bound by the <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube Terms of Service</a>.</p>
+        <p>How Google collects and processes data is explained in the <a href="http://www.google.com/policies/privacy" rel="noopener">Google Privacy Policy</a>. You can revoke this tool's access at any time at <a href="https://security.google.com/settings/security/permissions" rel="noopener">https://security.google.com/settings/security/permissions</a>, and the operator can also use the tool's 撤銷授權 (Disconnect) button (see section 9).</p>
+      </div>
+
+      <h2>1. Scope</h2>
+      <p>This policy explains how Missy Singularity Publisher ("the tool") handles data. The tool is a private, internal desktop tool. It runs only on its operator's own Windows PC and is used only by the operator, to manage the operator's own YouTube channels. It is not offered to the public, not sold, and has no other users. Operator: Missy Singularity LLC.</p>
+
+      <h2>2. YouTube API Services used</h2>
+      <p>The tool uses the YouTube Data API v3 and the YouTube Analytics API. The operator personally authorizes each channel through Google OAuth 2.0. The tool asks for these OAuth scopes: <code>youtube.upload</code> (upload videos); <code>youtube.force-ssl</code> (manage the operator's YouTube account: set thumbnails, captions and channel branding, update a video's privacy status at the time the operator schedules, and read and reply to comments on the operator's own videos); and <code>yt-analytics.readonly</code> (view YouTube Analytics reports for the operator's channels).</p>
+      <p>API methods the tool calls: videos.insert (upload); videos.update (status/publishAt only, for publishing the operator schedules); thumbnails.set; captions.insert; channels.list (mine=true, to confirm which channel a token belongs to); channels.update (brandingSettings: channel description, keywords, banner); channelBanners.insert; commentThreads.list; commentThreads.insert; comments.insert; and reports.query in the YouTube Analytics API.</p>
+
+      <h2>3. Data we access, collect and store</h2>
+      <ul>
+        <li><strong>Channel information:</strong> channel ID, channel title and handle, and branding settings such as the channel description, keywords and banner.</li>
+        <li><strong>Videos:</strong> video files the operator uploads, with their titles, descriptions, tags, thumbnails, captions, privacy status and scheduled publish time.</li>
+        <li><strong>Analytics:</strong> YouTube Analytics reports for the operator's own channels, such as views, watch time, audience retention and subscriber changes.</li>
+        <li><strong>Authorization tokens:</strong> Google OAuth 2.0 access and refresh tokens, used to call the APIs on the operator's behalf.</li>
+        <li><strong>Comments (only when the comment-reply feature is on):</strong> public comments on the operator's own videos, including the comment ID, the commenter's display name, the comment text and its like count, and the tool's own replies.</li>
+      </ul>
+      <p>The tool does not collect anyone's password, email address, phone number, location or payment details.</p>
+
+      <h2>4. How we use the data</h2>
+      <p>The data is used only to: upload the operator's videos to the operator's own channels and set their thumbnails and captions; set a video's privacy status and publish time when the operator schedules it; confirm which channel a token belongs to and set branding on the operator's own channels; read the operator's own channel analytics to decide what to make next; and reply to comments on the operator's own videos. It is not used for advertising or profiling, and it is not combined with data from other sources.</p>
+
+      <h2>5. Where the data is stored</h2>
+      <p>All data is stored only in local files and the tool's local database on the operator's own PC. OAuth tokens are kept in a local secrets folder that is excluded from version control (git-ignored). They are never uploaded to any server and never given to anyone. The tool has no cloud server and no online database.</p>
+
+      <h2>6. Sharing</h2>
+      <p>We do not sell, rent or trade any data. We do not share it with any third party, except:</p>
+      <ul>
+        <li><strong>Google / YouTube:</strong> the videos, thumbnails and channel settings the operator uploads are, by their nature, sent to YouTube.</li>
+        <li><strong>Anthropic (Claude API):</strong> only when the comment-reply feature is on, the tool sends the video title and the text of a single comment to Anthropic's Claude API to draft a reply. The commenter's name and channel ID are not sent. Anthropic processes this text under its own terms.</li>
+        <li><strong>Legal requirements:</strong> when required by law, court order or a competent authority.</li>
+      </ul>
+
+      <h2>7. Cookies and tracking</h2>
+      <p>This website uses no cookies, no analytics or tracking tools, and loads no external scripts, fonts or images. The tool does not store or read cookies or similar information on anyone's device or browser. It writes data only to local files on the operator's PC. This website is hosted on GitHub Pages; GitHub may process visitors' IP addresses in its server logs under its own privacy statement.</p>
+
+      <h2>8. Retention</h2>
+      <ul>
+        <li><strong>Authorization tokens:</strong> kept in the local secrets folder until they are revoked or stop working.</li>
+        <li><strong>Authorization checks:</strong> every 20 hours (at least once a day) the tool asks Google whether each channel's authorization is still valid. If Google says the grant was revoked, the tool deletes that channel's token and its stored API data at once.</li>
+        <li><strong>Analytics:</strong> while the channel is authorized, the numbers are read once a day and replace the earlier numbers (each video's first-week numbers are read once after that week ends and kept as the channel's own record). They are deleted when the channel is disconnected or the grant is revoked (see section 9).</li>
+        <li><strong>Comments:</strong> the commenter's display name and the comment text are cleared 30 days after the tool read them, and the local rollback copy is permanently deleted within 7 days after that. The comment ID and the tool's own reply are kept so that the tool never answers the same comment twice.</li>
+        <li>The operator's own source video files are not API data; the operator keeps them.</li>
+      </ul>
+
+      <h2>9. Revoking access</h2>
+      <p>You can revoke this tool's access at any time in either of these ways. You can also email the operator and ask for a channel's authorization to be revoked inside the tool.</p>
+      <ul>
+        <li><strong>Inside the tool:</strong> the operator presses the channel's 撤銷授權 (Disconnect) button on the tool's 頻道與上線 (Channels &amp; launch) page. The tool revokes the grant at Google, deletes the channel's token at once, and at once removes the channel's stored API data (comments, video statistics) from the tool's database. A local rollback copy of that data is permanently deleted within 7 days.</li>
+        <li><strong>On Google's page:</strong> revoke access on the Google security settings page: <a href="https://security.google.com/settings/security/permissions" rel="noopener">https://security.google.com/settings/security/permissions</a>. The tool re-checks authorization every 20 hours; as soon as Google says the grant was revoked, the tool deletes that channel's token and its stored API data at once.</li>
+      </ul>
+
+      <h2>10. Deleting your data</h2>
+      <p>Email <a href="mailto:a36145798@gmail.com">a36145798@gmail.com</a> to ask for deletion. We delete all related data held by the tool within 7 days and confirm by email. Deleting data from this tool does not delete or change anything on YouTube. Videos, comments and channel data on YouTube are managed in YouTube or YouTube Studio.</p>
+
+      <h2>11. Children</h2>
+      <p>The tool is not directed at children and does not knowingly collect data from children.</p>
+
+      <h2>12. Changes to this policy</h2>
+      <p>If this policy changes, we update this page and the "Last updated" date above.</p>
+
+      <h2>13. Contact</h2>
+      <p>For any question about this policy or your data, email <a href="mailto:a36145798@gmail.com">a36145798@gmail.com</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>© 2026 Missy Singularity LLC</p>
+  <p><a href="index.html">Missy Singularity LLC</a> · <a href="publisher.html">Publisher</a> · <a href="terms.html">服務條款 Terms of Service</a> · <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube Terms of Service</a> · <a href="http://www.google.com/policies/privacy" rel="noopener">Google Privacy Policy</a></p>
+</footer>
+</body>
+</html>
